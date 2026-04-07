@@ -43,6 +43,6 @@
 ## 📸 LabVIEW 前面板展示
 *(下面展示了项目在 LabVIEW 中运行时的图形化界面与仿真波形)*
 
-![LabVIEW 仿真截图 1](Project1/image_4f36cd.png)
-![LabVIEW 仿真截图 2](Project2/image_4f3a30.png)
-![前面板 UI 细节](Project2/image_4f3a4e.png)
+![LabVIEW 仿真截图 1](Project1/图片1.png)
+![LabVIEW 仿真截图 2](Project2/图片2.png)
+
